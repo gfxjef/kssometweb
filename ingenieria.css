@@ -1,0 +1,453 @@
+/* Ingenieria.css - Estilos específicos para la página Ingeniería y Proyectos */
+
+/* Body adjustments for fixed header */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding-top: 0;
+}
+
+/* ============================================================================
+   1) HERO SECTION - Ingeniería y Proyectos
+   ============================================================================ */
+
+.ingenieria-hero {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+.ingenieria-hero__background {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.ingenieria-hero__image {
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  will-change: transform;
+  transform: translateY(0px);
+}
+
+.ingenieria-hero__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(43, 90, 173, 0.8) 0%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.ingenieria-hero__content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #FFFFFF;
+  z-index: 2;
+  width: 90%;
+  max-width: 900px;
+}
+
+.ingenieria-hero__title {
+  font-size: var(--font-size-5xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 var(--space-6) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ingenieria-hero__subtitle {
+  font-size: var(--font-size-lg);
+  font-weight: 400;
+  margin: 0 0 var(--space-8) 0;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.6;
+}
+
+.ingenieria-hero__btn {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-8);
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 200ms ease-out;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.ingenieria-hero__btn:hover {
+  background: #E67E00;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.ingenieria-hero__btn:active {
+  transform: translateY(0);
+}
+
+/* ============================================================================
+   2) SERVICES CARDS SECTION - Tarjetas de servicios 2x2
+   ============================================================================ */
+
+.ingenieria-services {
+  padding: var(--space-12) 0;
+  background-color: var(--color-white);
+}
+
+.ingenieria-services__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service-card {
+  position: relative;
+  height: auto;
+  min-height: 400px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: background-color 200ms ease-out, box-shadow 200ms ease-out;
+  cursor: pointer;
+  background-color: var(--color-gray-100); /* Fondo sutil */
+  padding: var(--space-6);
+}
+
+.service-card:hover {
+  background-color: var(--color-gray-200); /* Hover sutil */
+  box-shadow: var(--shadow-xl);
+}
+
+.service-card__content {
+  position: relative;
+  color: #1A1A1A;
+  text-align: left;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.service-card__title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 var(--space-4) 0;
+  color: #1A1A1A;
+}
+
+.service-card__description {
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+  margin: 0 0 var(--space-4) 0;
+  color: #1A1A1A;
+}
+
+.service-card__benefits-title {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  margin: var(--space-3) 0 var(--space-2) 0;
+  color: #1A1A1A;
+}
+
+.service-card__benefits {
+  margin: 0 0 var(--space-6) 0;
+  padding-left: var(--space-4);
+  color: #1A1A1A;
+}
+
+.service-card__benefits li {
+  margin-bottom: var(--space-1);
+  line-height: 1.5;
+  font-size: var(--font-size-sm);
+}
+
+
+/* ============================================================================
+   3) CONTACTO SECTION - Reutilizada del metrología
+   ============================================================================ */
+
+.contacto {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url('https://www.kossomet.com/AppUp/web_kossodomet/cientifico-que-trabaja-laboratorio-que-analiza-vacuna-prueba-prueba-comprobando-datos-droga-pie-delante-pc-scaled.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: var(--space-12) 0;
+  color: #FFFFFF;
+}
+
+.contacto__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-10);
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* Info de Contacto */
+.contacto__info {
+  padding-top: var(--space-8);
+}
+
+.contacto__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 var(--space-8) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.contacto__item {
+  margin-bottom: var(--space-6);
+}
+
+.contacto__label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: #FF8C00;
+  margin-bottom: var(--space-2);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.contacto__value {
+  font-size: var(--font-size-md);
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.contacto__value a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contacto__value a:hover {
+  color: #FF8C00;
+}
+
+/* Formulario */
+.contacto__form {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  color: #1A1A1A;
+}
+
+.form__title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: #FF8C00;
+  margin: 0 0 var(--space-6) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.form__group {
+  margin-bottom: var(--space-4);
+}
+
+.form__input {
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  background: #FAFAFA;
+  transition: all 200ms ease-out;
+}
+
+.form__input:focus {
+  outline: none;
+  border-color: #FF8C00;
+  background: #FFFFFF;
+}
+
+.form__input::placeholder {
+  color: #9CA3AF;
+}
+
+.form__textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form__submit {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-6);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: all 200ms ease-out;
+  width: 100%;
+}
+
+.form__submit:hover {
+  background: #E67E00;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.form__submit:active {
+  transform: translateY(0);
+}
+
+.form__submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ============================================================================
+   4) RESPONSIVE DESIGN
+   ============================================================================ */
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+  .ingenieria-hero {
+    height: 400px;
+  }
+  
+  .ingenieria-hero__title {
+    font-size: var(--font-size-4xl);
+  }
+  
+  .ingenieria-hero__subtitle {
+    font-size: var(--font-size-md);
+  }
+  
+  .ingenieria-services__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+  
+  .service-card {
+    min-height: 350px;
+  }
+  
+  .contacto__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+  
+  .contacto__info {
+    padding-right: 0;
+  }
+  
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ingenieria-hero {
+    height: 350px;
+  }
+  
+  .ingenieria-hero__title {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .ingenieria-hero__subtitle {
+    font-size: var(--font-size-sm);
+  }
+  
+  .ingenieria-services {
+    padding: var(--space-8) 0;
+  }
+  
+  .ingenieria-services__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+  
+  .service-card {
+    min-height: 300px;
+  }
+  
+  .service-card__title {
+    font-size: var(--font-size-lg);
+  }
+  
+  .service-card__description {
+    font-size: var(--font-size-xs);
+  }
+  
+  .contacto {
+    padding: var(--space-8) 0;
+  }
+  
+  .contacto__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  
+  .contacto__info {
+    padding-right: 0;
+  }
+  
+  .contacto__title {
+    font-size: var(--font-size-xl);
+  }
+  
+  .contacto__form {
+    padding: var(--space-6);
+  }
+  
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Desktop Large */
+@media (min-width: 1024px) {
+  .ingenieria-hero {
+    height: 600px;
+  }
+  
+  .ingenieria-hero__title {
+    font-size: var(--font-size-6xl);
+  }
+  
+  .service-card {
+    min-height: 450px;
+  }
+  
+  .service-card__title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .service-card__description {
+    font-size: var(--font-size-md);
+  }
+}

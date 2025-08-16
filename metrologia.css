@@ -1,0 +1,697 @@
+/* Metrologia.css - Estilos específicos para la página Metrología */
+
+/* Body adjustments for fixed header */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding-top: 0;
+}
+
+/* ============================================================================
+   1) HERO SECTION - Metrología
+   ============================================================================ */
+
+.metrologia-hero {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+.metrologia-hero__background {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.metrologia-hero__image {
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  will-change: transform;
+  transform: translateY(0px);
+}
+
+.metrologia-hero__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(43, 90, 173, 0.8) 0%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.metrologia-hero__content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #FFFFFF;
+  z-index: 2;
+  width: 90%;
+  max-width: 900px;
+}
+
+.metrologia-hero__title {
+  font-size: var(--font-size-5xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 var(--space-6) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.metrologia-hero__subtitle {
+  font-size: var(--font-size-lg);
+  font-weight: 400;
+  margin: 0 0 var(--space-8) 0;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.6;
+}
+
+.metrologia-hero__btn {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-8);
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 200ms ease-out;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.metrologia-hero__btn:hover {
+  background: #E67E00;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.metrologia-hero__btn:active {
+  transform: translateY(0);
+}
+
+/* ============================================================================
+   2) INFO SECTION - Información con imagen y texto estructurado
+   ============================================================================ */
+
+.metrologia-info {
+  padding: var(--space-12) 0;
+  background-color: var(--color-gray-50);
+}
+
+.metrologia-info__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-11);
+  align-items: start;
+}
+
+/* Columna Izquierda - Texto */
+.metrologia-info__text {
+  padding-right: var(--space-6);
+}
+
+.metrologia-info__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  margin: 0 0 var(--space-6) 0;
+  color: var(--color-gray-900);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.metrologia-info__description {
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-gray-700);
+  margin: 0 0 var(--space-8) 0;
+}
+
+.metrologia-info__section {
+  margin-bottom: var(--space-8);
+}
+
+.metrologia-info__section-title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin: 0 0 var(--space-4) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.metrologia-info__section-text {
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-gray-700);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.metrologia-info__list {
+  margin: 0 0 var(--space-6) 0;
+  padding-left: var(--space-6);
+}
+
+.metrologia-info__list li {
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-gray-700);
+  margin-bottom: var(--space-3);
+  position: relative;
+}
+
+.metrologia-info__list li::marker {
+  color: var(--color-primary);
+}
+
+.metrologia-info__btn {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-8);
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 200ms ease-out;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.metrologia-info__btn:hover {
+  background: #E67E00;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Columna Derecha - Imagen */
+.metrologia-info__images {
+  position: relative;
+}
+
+.metrologia-info__image-container {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.metrologia-info__image {
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  will-change: transform;
+  transform: translateY(0px);
+}
+
+/* ============================================================================
+   3) LABORATORIOS CARDS SECTION - Tarjetas de laboratorios
+   ============================================================================ */
+
+.metrologia-labs {
+  padding: var(--space-12) 0;
+  background-color: var(--color-white);
+}
+
+.metrologia-labs__header {
+  text-align: center;
+  margin-bottom: var(--space-10);
+}
+
+.metrologia-labs__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.metrologia-labs__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.lab-card {
+  position: relative;
+  height: 300px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+  cursor: pointer;
+}
+
+.lab-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+.lab-card__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lab-card__overlay-dark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  transition: background 400ms ease-out;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.lab-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transition: all 400ms ease-out;
+  transform: scale(1);
+  z-index: 1;
+}
+
+.lab-card:hover .lab-card__image {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}
+
+.lab-card:hover .lab-card__overlay-dark {
+  background: rgba(247, 147, 23, 0.5);
+}
+
+.lab-card__overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -30%);
+  opacity: 0;
+  transition: opacity 400ms ease-out;
+  z-index: 4;
+}
+
+.lab-card:hover .lab-card__overlay {
+  opacity: 1;
+}
+
+.lab-card__btn {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-2) var(--space-4);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 200ms ease-out;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.lab-card__overlay-content {
+  text-align: center;
+}
+
+.lab-card__overlay-text {
+  font-size: var(--font-size-xs);
+  line-height: 1.3;
+  color: #D1D5DB;
+  margin: 0 0 var(--space-3) 0;
+}
+
+.lab-card__overlay-section {
+  margin-bottom: var(--space-3);
+}
+
+.lab-card__overlay-section-title {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: #FFFFFF;
+  margin: 0 0 var(--space-2) 0;
+  text-transform: uppercase;
+}
+
+.lab-card__overlay-list {
+  font-size: var(--font-size-xs);
+  line-height: 1.3;
+  color: #D1D5DB;
+  margin: 0;
+  text-align: left;
+  padding-left: var(--space-4);
+}
+
+.lab-card__overlay-list li {
+  margin-bottom: var(--space-1);
+}
+
+.lab-card__btn:hover {
+  background: #E67E00;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.lab-card__content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: var(--space-4);
+  color: var(--color-white);
+  z-index: 3;
+  text-align: center;
+  width: 90%;
+}
+
+.lab-card__title {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* ============================================================================
+   4) CONTACTO SECTION - Reutilizada del index
+   ============================================================================ */
+
+.contacto {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url('https://www.kossomet.com/AppUp/web_kossodomet/cientifico-que-trabaja-laboratorio-que-analiza-vacuna-prueba-prueba-comprobando-datos-droga-pie-delante-pc-scaled.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: var(--space-12) 0;
+  color: #FFFFFF;
+}
+
+.contacto__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-10);
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* Info de Contacto */
+.contacto__info {
+  padding-top: var(--space-8);
+}
+
+.contacto__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 var(--space-8) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.contacto__item {
+  margin-bottom: var(--space-6);
+}
+
+.contacto__label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: #FF8C00;
+  margin-bottom: var(--space-2);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.contacto__value {
+  font-size: var(--font-size-md);
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.contacto__value a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contacto__value a:hover {
+  color: #FF8C00;
+}
+
+/* Formulario */
+.contacto__form {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  color: #1A1A1A;
+}
+
+.form__title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: #FF8C00;
+  margin: 0 0 var(--space-6) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.form__group {
+  margin-bottom: var(--space-4);
+}
+
+.form__input {
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  background: #FAFAFA;
+  transition: all 200ms ease-out;
+}
+
+.form__input:focus {
+  outline: none;
+  border-color: #FF8C00;
+  background: #FFFFFF;
+}
+
+.form__input::placeholder {
+  color: #9CA3AF;
+}
+
+.form__textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form__submit {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-6);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: all 200ms ease-out;
+  width: 100%;
+}
+
+.form__submit:hover {
+  background: #E67E00;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.form__submit:active {
+  transform: translateY(0);
+}
+
+.form__submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ============================================================================
+   5) RESPONSIVE DESIGN
+   ============================================================================ */
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+  .metrologia-hero {
+    height: 400px;
+  }
+  
+  .metrologia-hero__title {
+    font-size: var(--font-size-4xl);
+  }
+  
+  .metrologia-hero__subtitle {
+    font-size: var(--font-size-md);
+  }
+  
+  .metrologia-info__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+  
+  .metrologia-info__text {
+    padding-right: 0;
+    order: -1;
+  }
+  
+  .metrologia-info__image-container {
+    height: 400px;
+  }
+  
+  .metrologia-labs__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-5);
+  }
+  
+  .lab-card {
+    height: 250px;
+  }
+  
+  .contacto__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+  
+  .contacto__info {
+    padding-right: 0;
+  }
+  
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .metrologia-hero {
+    height: 350px;
+  }
+  
+  .metrologia-hero__title {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .metrologia-hero__subtitle {
+    font-size: var(--font-size-sm);
+  }
+  
+  .metrologia-info {
+    padding: var(--space-8) 0;
+  }
+  
+  .metrologia-info__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  
+  .metrologia-info__text {
+    padding-right: 0;
+    order: -1;
+  }
+  
+  .metrologia-info__image-container {
+    height: 300px;
+  }
+  
+  .metrologia-info__title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .metrologia-labs {
+    padding: var(--space-8) 0;
+  }
+  
+  .metrologia-labs__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+  
+  .lab-card {
+    height: 200px;
+  }
+  
+  .lab-card__title {
+    font-size: var(--font-size-xs);
+  }
+  
+  .contacto {
+    padding: var(--space-8) 0;
+  }
+  
+  .contacto__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  
+  .contacto__info {
+    padding-right: 0;
+  }
+  
+  .contacto__title {
+    font-size: var(--font-size-xl);
+  }
+  
+  .contacto__form {
+    padding: var(--space-6);
+  }
+  
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Desktop Large */
+@media (min-width: 1024px) {
+  .metrologia-hero {
+    height: 600px;
+  }
+  
+  .metrologia-hero__title {
+    font-size: var(--font-size-6xl);
+  }
+  
+  .metrologia-info__image-container {
+    height: 700px;
+  }
+  
+  .lab-card {
+    height: 350px;
+  }
+}

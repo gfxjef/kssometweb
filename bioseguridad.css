@@ -1,0 +1,517 @@
+/* ================================
+   BIOSEGURIDAD PAGE STYLES
+   ================================ */
+
+/* Hero Section */
+.bio-hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #000;
+}
+
+.bio-hero__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.bio-hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  will-change: transform;
+  transition: transform 0.3s ease-out;
+}
+
+.bio-hero__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.4) 0%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+  z-index: 2;
+}
+
+.bio-hero__content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  padding: 0 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.bio-hero__title {
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 900;
+  color: #fff;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.bio-hero__subtitle {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: #fff;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.bio-hero__btn {
+  display: inline-block;
+  padding: 15px 40px;
+  background: #FF8C00;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.bio-hero__btn:hover {
+  background: #ff7700;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Equipment Section */
+.bio-equipment {
+  padding: 0;
+  background: #f8f9fa;
+}
+
+.bio-equipment__item {
+  margin-bottom: 0;
+  background: white;
+  overflow: hidden;
+}
+
+.bio-equipment__item:last-child {
+  margin-bottom: 0;
+}
+
+.bio-equipment__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 80px 0;
+  min-height: 500px;
+}
+
+.bio-equipment__wrapper--reverse {
+  flex-direction: row-reverse;
+}
+
+.bio-equipment__content {
+  flex: 1;
+  max-width: 500px;
+  padding: 0 20px;
+}
+
+.bio-equipment__title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.bio-equipment__description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4a5568;
+  margin: 0;
+}
+
+.bio-equipment__image-wrapper {
+  flex: 1;
+  position: relative;
+  text-align: center;
+  background: #f5f5f5;
+  padding: 40px;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bio-equipment__image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.bio-equipment__image:hover {
+  transform: scale(1.02);
+}
+
+.bio-equipment__brand {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #004080;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bio-equipment__model {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 0.875rem;
+  font-style: italic;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Alternating background colors */
+.bio-equipment__item--left {
+  background: white;
+}
+
+.bio-equipment__item--right {
+  background: #f7fafc;
+}
+
+/* Info Section */
+.bio-info {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.bio-info__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.info-card {
+  padding: 40px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border-left: 4px solid #FF8C00;
+}
+
+.info-card__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.info-card__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.info-card__list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 12px;
+  line-height: 1.6;
+  color: #666;
+}
+
+.info-card__list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #FF8C00;
+  font-weight: 700;
+}
+
+/* Contacto Section (reusing styles from ingenieria.css) */
+.contacto {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+}
+
+.contacto__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.contacto__info {
+  padding: 40px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contacto__title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.3;
+}
+
+.contacto__item {
+  margin-bottom: 25px;
+}
+
+.contacto__label {
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.5px;
+}
+
+.contacto__value {
+  color: #666;
+  font-style: normal;
+  line-height: 1.6;
+}
+
+.contacto__value a {
+  color: #FF8C00;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contacto__value a:hover {
+  color: #ff7700;
+  text-decoration: underline;
+}
+
+/* Form */
+.contacto__form {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form__title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form__group {
+  margin-bottom: 0;
+}
+
+.form__input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.form__input:focus {
+  outline: none;
+  border-color: #FF8C00;
+  box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.1);
+}
+
+.form__input::placeholder {
+  color: #9CA3AF;
+}
+
+.form__textarea {
+  min-height: 120px;
+  resize: vertical;
+  margin-top: 20px;
+}
+
+.form__submit {
+  background: #FF8C00;
+  color: #fff;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.form__submit:hover {
+  background: #ff7700;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 140, 0, 0.3);
+}
+
+.form__submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .bio-equipment__wrapper,
+  .bio-equipment__wrapper--reverse {
+    flex-direction: column;
+    padding: 60px 20px;
+    gap: 40px;
+  }
+  
+  .bio-equipment__content {
+    max-width: 100%;
+    text-align: center;
+    padding: 0;
+  }
+  
+  .bio-equipment__title {
+    font-size: 2rem;
+  }
+
+  .bio-info__grid {
+    grid-template-columns: 1fr;
+    max-width: 700px;
+  }
+
+  .contacto__content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bio-hero {
+    height: 70vh;
+    min-height: 500px;
+  }
+
+  .bio-hero__title {
+    font-size: 2rem;
+  }
+
+  .bio-hero__subtitle {
+    font-size: 1rem;
+  }
+
+  .bio-equipment__wrapper,
+  .bio-equipment__wrapper--reverse {
+    padding: 40px 15px;
+    gap: 30px;
+  }
+  
+  .bio-equipment__title {
+    font-size: 1.5rem;
+  }
+  
+  .bio-equipment__description {
+    font-size: 1rem;
+  }
+  
+  .bio-equipment__image {
+    max-width: 100%;
+  }
+
+  .bio-info {
+    padding: 60px 20px;
+  }
+
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+
+  .contacto {
+    padding: 60px 0;
+  }
+
+  .contacto__info,
+  .contacto__form {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bio-hero__title {
+    font-size: 1.75rem;
+  }
+
+  .bio-hero__btn {
+    padding: 12px 30px;
+    font-size: 0.875rem;
+  }
+
+  .bio-equipment__title {
+    font-size: 1.25rem;
+  }
+
+  .info-card {
+    padding: 25px;
+  }
+
+  .info-card__title {
+    font-size: 1.25rem;
+  }
+
+  .contacto__title {
+    font-size: 1.25rem;
+  }
+
+  .form__title {
+    font-size: 1.25rem;
+  }
+}

@@ -1,0 +1,170 @@
+/* ================================
+   SOPORTE TÉCNICO STYLES
+   ================================ */
+
+/* Soporte Services Section */
+.soporte-servicios {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.soporte-servicios__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.soporte-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  padding: 60px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.soporte-card:last-child {
+  border-bottom: none;
+}
+
+/* Alternating layout */
+.soporte-card:nth-child(even) {
+  background: #fafafa;
+}
+
+.soporte-card:nth-child(even) .soporte-card__image-wrapper {
+  order: -1;
+}
+
+.soporte-card__content {
+  padding-right: 20px;
+}
+
+.soporte-card:nth-child(even) .soporte-card__content {
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+.soporte-card__title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.soporte-card__description {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #4a5568;
+  margin: 0;
+}
+
+.soporte-card__image-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  padding: 20px;
+  min-height: 300px;
+}
+
+.soporte-card__image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.soporte-card__image:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .soporte-card {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .soporte-card__content,
+  .soporte-card:nth-child(even) .soporte-card__content {
+    padding-right: 0;
+    padding-left: 0;
+    order: 2;
+  }
+  
+  .soporte-card__image-wrapper,
+  .soporte-card:nth-child(even) .soporte-card__image-wrapper {
+    order: 1;
+  }
+  
+  .soporte-card__title {
+    font-size: 1.875rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .soporte-servicios {
+    padding: 60px 0;
+  }
+  
+  .soporte-card {
+    gap: 30px;
+    padding: 40px 15px;
+  }
+  
+  .soporte-card__title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .soporte-card__description {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  .soporte-card__image-wrapper {
+    min-height: 250px;
+    padding: 15px;
+  }
+  
+  .soporte-card__image {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .soporte-servicios {
+    padding: 40px 0;
+  }
+  
+  .soporte-card {
+    gap: 25px;
+    padding: 30px 10px;
+  }
+  
+  .soporte-card__title {
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+  }
+  
+  .soporte-card__description {
+    font-size: 0.95rem;
+  }
+  
+  .soporte-card__image-wrapper {
+    min-height: 200px;
+    padding: 10px;
+  }
+}

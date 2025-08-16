@@ -1,0 +1,148 @@
+/* ================================
+   BIOSEGURIDAD CUSTOM STYLES
+   ================================ */
+
+/* Bioseguridad Equipment Section */
+.bioseguridad-equipos {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.bioseguridad-equipos__item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-bottom: 80px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+.bioseguridad-equipos__item:last-child {
+  margin-bottom: 0;
+}
+
+.bioseguridad-equipos__content {
+  padding-right: 20px;
+}
+
+.bioseguridad-equipos__title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.bioseguridad-equipos__description {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #4a5568;
+  margin: 0;
+}
+
+.bioseguridad-equipos__image-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  padding: 20px;
+  min-height: 250px;
+}
+
+.bioseguridad-equipos__image {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.12));
+}
+
+.bioseguridad-equipos__image--no-shadow {
+  filter: none;
+}
+
+.bioseguridad-equipos__image:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .bioseguridad-equipos__item {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  
+  .bioseguridad-equipos__content {
+    padding-right: 0;
+    order: 2;
+  }
+  
+  .bioseguridad-equipos__image-wrapper {
+    order: 1;
+  }
+  
+  .bioseguridad-equipos__title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .bioseguridad-equipos {
+    padding: 60px 0;
+  }
+  
+  .bioseguridad-equipos__item {
+    gap: 30px;
+    margin-bottom: 60px;
+    padding: 0 15px;
+  }
+  
+  .bioseguridad-equipos__title {
+    font-size: 1.75rem;
+    margin-bottom: 20px;
+  }
+  
+  .bioseguridad-equipos__description {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  .bioseguridad-equipos__image-wrapper {
+    min-height: 200px;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bioseguridad-equipos {
+    padding: 40px 0;
+  }
+  
+  .bioseguridad-equipos__item {
+    gap: 25px;
+    margin-bottom: 40px;
+    padding: 0 10px;
+  }
+  
+  .bioseguridad-equipos__title {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+  }
+  
+  .bioseguridad-equipos__description {
+    font-size: 0.95rem;
+  }
+  
+  .bioseguridad-equipos__image-wrapper {
+    min-height: 180px;
+    padding: 10px;
+  }
+}

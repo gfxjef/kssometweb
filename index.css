@@ -1,0 +1,868 @@
+/* Index.css - Estilos específicos para la página principal */
+
+/* Body adjustments for fixed header */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding-top: 0;
+}
+
+/* 1) HERO SLIDER */
+.hero-slider {
+  position: relative;
+  height: 748px;
+  overflow: hidden;
+}
+
+.hero-slider__slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 800ms ease-in-out;
+}
+
+.hero-slider__slide--active {
+  opacity: 1;
+}
+
+.hero-slider__background {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-slider__image {
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  will-change: transform;
+  transform: translateY(0px);
+  transition: transform 0.1s ease-out;
+}
+
+.hero-slider__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(43, 90, 173, 0.8) 0%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.hero-slider__content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #FFFFFF;
+  z-index: 2;
+  width: 90%;
+  max-width: 800px;
+}
+
+.hero-slider__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 var(--space-4) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.hero-slider__subtitle {
+  font-size: var(--font-size-lg);
+  font-weight: 400;
+  margin: 0 0 var(--space-6) 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-slider__btn {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-6);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 200ms ease-out;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.hero-slider__btn:hover {
+  background: #E67E00;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 140, 0, 0.3);
+}
+
+.hero-slider__navigation {
+  position: absolute;
+  bottom: var(--space-6);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: var(--space-3);
+  z-index: 3;
+}
+
+.hero-slider__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  border: none;
+  cursor: pointer;
+  transition: all 200ms ease-out;
+}
+
+.hero-slider__dot--active {
+  background: #FF8C00;
+  transform: scale(1.2);
+}
+
+/* 2) SERVICIOS SECTION */
+.servicios {
+  background: linear-gradient(180deg, #F5F5F5 0%, #E8E8E8 100%);
+  padding: var(--space-12) 0;
+}
+
+.servicios__header {
+  text-align: center;
+  margin-bottom: var(--space-10);
+}
+
+.servicios__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0 0 var(--space-4) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.servicios__subtitle {
+  font-size: var(--font-size-lg);
+  color: #6B7280;
+  margin: 0;
+}
+
+.servicios__grid {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.servicio-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  flex: 1;
+  min-width: 304px;
+}
+
+.servicio-card {
+  background: #FFFFFF;
+  overflow: hidden;
+  position: relative;
+  height: 483px;
+  flex: 1;
+  min-width: 304px;
+  cursor: pointer;
+}
+
+.servicio-card-link:hover .servicio-card__image {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}
+
+.servicio-card__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.servicio-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transition: all 400ms ease-out;
+  transform: scale(1);
+}
+
+.servicio-card__overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.8) 40%, rgba(0, 0, 0, 0.5) 70%, transparent 100%);
+  transform: translateY(80px);
+  transition: transform 400ms ease-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--space-5);
+  z-index: 3;
+}
+
+.servicio-card-link:hover .servicio-card__overlay {
+  transform: translateY(0);
+}
+
+.servicio-card__content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: var(--space-5);
+  color: #FFFFFF;
+  z-index: 4;
+  text-align: center;
+}
+
+.servicio-card__title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin: 0 0 var(--space-3) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.servicio-card__btn {
+  background: transparent;
+  color: #FFFFFF;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  text-decoration: none;
+  display: block;
+  margin: var(--space-2) auto 0;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 300ms ease-out 100ms;
+  text-align: center;
+  cursor: pointer;
+}
+
+.servicio-card__btn:hover {
+  background: transparent;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.servicio-card-link:hover .servicio-card__btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.servicio-card__btn:hover {
+  background: #E67E00;
+}
+
+/* 3) CLIENTES SECTION */
+.clientes {
+  background: #FFFFFF;
+  padding: var(--space-12) 0;
+}
+
+.clientes__header {
+  text-align: center;
+  margin-bottom: var(--space-10);
+}
+
+.clientes__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0 0 var(--space-4) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.clientes__subtitle {
+  font-size: var(--font-size-lg);
+  color: #6B7280;
+  margin: 0;
+}
+
+.clientes__grid {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-8);
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  flex-wrap: nowrap;
+}
+
+.cliente-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  min-width: 180px;
+  padding: var(--space-4);
+  transition: all 200ms ease-out;
+  filter: grayscale(100%);
+}
+
+.cliente-logo:hover {
+  filter: grayscale(0%);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.cliente-logo img {
+  max-width: 100%;
+  max-height: 80px;
+  object-fit: contain;
+}
+
+/* 4) INFO SECTION */
+.info-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 500px;
+}
+
+.info-panel {
+  padding: var(--space-10);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.info-panel--dark {
+  background: #2D3748;
+  color: #FFFFFF;
+  align-items: flex-end;
+  padding-right: var(--space-12);
+}
+
+.info-panel--blue {
+  background: #1A365D;
+  color: #FFFFFF;
+  align-items: flex-start;
+  padding-left: var(--space-12);
+}
+
+.info-panel__content {
+  max-width: 450px;
+}
+
+.info-panel__logo {
+  width: 80px;
+  height: 80px;
+  margin-bottom: var(--space-6);
+}
+
+.info-panel__logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.info-panel__brand {
+  color: #FF8C00;
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  margin: 0 0 var(--space-4) 0;
+}
+
+.info-panel__title {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  margin: 0 0 var(--space-6) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.info-panel__content {
+  margin-bottom: var(--space-6);
+}
+
+.info-panel__text {
+  font-size: var(--font-size-md);
+  line-height: 1.6;
+  margin: 0 0 var(--space-4) 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.info-panel__btn {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-6);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition: all 200ms ease-out;
+}
+
+.info-panel__btn:hover {
+  background: #E67E00;
+  transform: translateY(-2px);
+}
+
+/* 5) CONTACTO SECTION */
+.contacto {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url('https://www.kossomet.com/AppUp/web_kossodomet/cientifico-que-trabaja-laboratorio-que-analiza-vacuna-prueba-prueba-comprobando-datos-droga-pie-delante-pc-scaled.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: var(--space-12) 0;
+  color: #FFFFFF;
+}
+
+.contacto__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-10);
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.contacto__info {
+  padding-top: var(--space-8);
+}
+
+.contacto__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 var(--space-8) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.contacto__item {
+  margin-bottom: var(--space-6);
+}
+
+.contacto__label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: #FF8C00;
+  margin-bottom: var(--space-2);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.contacto__value {
+  font-size: var(--font-size-md);
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.contacto__value a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contacto__value a:hover {
+  color: #FF8C00;
+}
+
+.contacto__form {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  color: #1A1A1A;
+}
+
+.form__title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: #FF8C00;
+  margin: 0 0 var(--space-6) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.form__group {
+  margin-bottom: var(--space-4);
+}
+
+.form__input {
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  background: #FAFAFA;
+  transition: all 200ms ease-out;
+}
+
+.form__input:focus {
+  outline: none;
+  border-color: #FF8C00;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 2px rgba(255, 140, 0, 0.1);
+}
+
+.form__textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form__submit {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-6);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition: all 200ms ease-out;
+  width: 100%;
+}
+
+.form__submit:hover {
+  background: #E67E00;
+  transform: translateY(-2px);
+}
+
+/* 6) MAPA SECTION */
+.mapa {
+  height: 400px;
+  overflow: hidden;
+}
+
+.mapa iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* 7) INNOVACION SECTION */
+.innovacion {
+  background: #2D3748;
+  color: #FFFFFF;
+  padding: var(--space-12) 0;
+  text-align: center;
+}
+
+.innovacion__brand {
+  color: #FF8C00;
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  margin: 0 0 var(--space-4) 0;
+}
+
+.innovacion__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  margin: 0 0 var(--space-8) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.innovacion__btn {
+  background: #FF8C00;
+  color: #FFFFFF;
+  padding: var(--space-4) var(--space-6);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition: all 200ms ease-out;
+}
+
+.innovacion__btn:hover {
+  background: #E67E00;
+  transform: translateY(-2px);
+}
+
+/* 8) RESPONSIVE */
+@media (max-width: 1024px) {
+  .servicios__grid {
+    flex-wrap: wrap;
+  }
+  
+  .servicio-card {
+    min-width: calc(33.333% - 1px);
+    flex: 1 1 calc(33.333% - 1px);
+  }
+  
+  .clientes__grid {
+    flex-wrap: wrap;
+    gap: var(--space-4);
+  }
+  
+  .cliente-logo {
+    min-width: 150px;
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-slider__title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .servicios__grid {
+    flex-direction: column;
+  }
+  
+  .servicio-card {
+    min-width: 100%;
+    width: 100%;
+  }
+  
+  .clientes__grid {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  .cliente-logo {
+    width: 100%;
+    max-width: 250px;
+  }
+  
+  .info-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .info-panel {
+    padding: var(--space-8) var(--space-5);
+  }
+  
+  .contacto__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  
+  .form__row {
+    flex-direction: column;
+  }
+  
+  .form__row .form__group {
+    width: 100%;
+  }
+  
+  .contacto__title {
+    font-size: var(--font-size-2xl);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-slider {
+    height: 50vh;
+    min-height: 350px;
+    max-height: 400px;
+  }
+  
+  .hero-slider__title {
+    font-size: var(--font-size-xl);
+  }
+  
+  .servicios,
+  .clientes,
+  .contacto,
+  .innovacion {
+    padding: var(--space-8) 0;
+  }
+  
+  .clientes__grid {
+    flex-direction: column;
+  }
+}
+
+/* 9) BIOSEGURIDAD EQUIPOS SECTION */
+.bioseguridad-equipos {
+  background: #FFFFFF;
+  padding: var(--space-12) 0;
+}
+
+.bioseguridad-section {
+  margin-bottom: var(--space-12);
+}
+
+.bioseguridad-section:last-child {
+  margin-bottom: 0;
+}
+
+.bioseguridad-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-10);
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bioseguridad-text {
+  padding: var(--space-6);
+}
+
+.bioseguridad-title {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0 0 var(--space-6) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.bioseguridad-description {
+  font-size: var(--font-size-md);
+  color: #4A5568;
+  line-height: 1.6;
+  margin: 0 0 var(--space-6) 0;
+}
+
+.bioseguridad-specs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.spec-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.spec-label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: #6B7280;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  min-width: 60px;
+}
+
+.spec-value {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  color: #FF8C00;
+}
+
+.bioseguridad-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-4);
+}
+
+.equipment-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  transition: all 300ms ease-out;
+}
+
+.equipment-image:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.18);
+}
+
+/* Responsive para bioseguridad */
+@media (max-width: 768px) {
+  .bioseguridad-content {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    text-align: center;
+  }
+  
+  .bioseguridad-text {
+    padding: var(--space-4);
+    order: 2;
+  }
+  
+  .bioseguridad-image {
+    order: 1;
+    padding: var(--space-2);
+  }
+  
+  .bioseguridad-title {
+    font-size: var(--font-size-xl);
+  }
+  
+  .spec-item {
+    justify-content: center;
+  }
+  
+  .equipment-image {
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bioseguridad-equipos {
+    padding: var(--space-8) 0;
+  }
+  
+  .bioseguridad-section {
+    margin-bottom: var(--space-8);
+  }
+  
+  .bioseguridad-content {
+    gap: var(--space-4);
+  }
+  
+  .bioseguridad-title {
+    font-size: var(--font-size-lg);
+  }
+  
+  .bioseguridad-description {
+    font-size: var(--font-size-sm);
+  }
+  
+  .equipment-image {
+    max-width: 300px;
+    border-radius: var(--radius-sm);
+  }
+  
+  .spec-item {
+    flex-direction: column;
+    gap: var(--space-2);
+    text-align: center;
+  }
+  
+  .spec-label {
+    min-width: auto;
+  }
+}

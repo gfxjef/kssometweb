@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv:*)",
+      "Bash(grep:*)",
+      "Bash(python:*)",
+      "Bash(rm:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(find:*)",
+      "Bash(for file in \"C:\\Users\\USER\\Desktop\\python projects\\kssmet\\web\"/*.html)",
+      "Bash(do if grep -q \"<form>\" \"$file\")",
+      "Bash(then echo \"Actualizando: $file\")",
+      "Bash(sed:*)",
+      "Bash(fi)",
+      "Bash(done)",
+      "Bash(for file in \"C:\\Users\\USER\\Desktop\\python projects\\kssmet\\web\"laboratorio-*.html)",
+      "Bash(do sed -i 's|href=\"\"#pdf\"\"|href=\"\"https://www.kossomet.com/AppUp/default/ALCANCE-DE-SERVICIOS-PARA-PAGINA.pdf\"\" target=\"\"_blank\"\"|g; s|href=\"\"#\"\"|href=\"\"https://www.kossomet.com/AppUp/default/ALCANCE-DE-SERVICIOS-PARA-PAGINA.pdf\"\" target=\"\"_blank\"\"|g' \"$file\")",
+      "Bash(for file in \"C:\\Users\\USER\\Desktop\\python projects\\kssmet\\web\"/*laboratorio-*.html)",
+      "Bash(for file in \"C:\\Users\\USER\\Desktop\\python projects\\kssmet\\web\"/{UIA,soporte,metrologia,bioseguridad,nosotros}.html)",
+      "Bash(do sed -i 's|href=\"\"/contacto\"\"|href=\"\"/contacto.html\"\"|g' \"$file\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
